@@ -23,7 +23,7 @@
     "@tanstack/react-query": "^5.90.20",
     "@tanstack/react-router": "^1.157.18",
     "@tanstack/react-store": "^0.8.0",
-    "better-auth": "^1.7.2",
+    "better-auth": "^1.7.16",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "radix-ui": "^1.4.3",
